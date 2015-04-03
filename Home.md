@@ -1,4 +1,4 @@
-# Advanced Gtk+ Sequencer Libraries & GSequencer
+# AGS Libraries & GSequencer
 Advanced Gtk+ Sequencer is intended to use for music composition. It features a piano roll, as well a synth, matrix editor, drum machine, soundfont2 player, mixer and an output panel.
 It's designed to be highly configurable, you may add effects to its effect chain, add or remove audio channels/pads.
 You may set up a fully functional network of engines, therefore exists a link editor for linking audio lines.
