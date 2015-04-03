@@ -1,5 +1,5 @@
 ## Manual
-The very first thing you should is creating .gsequencer directory in your $HOME download sample configuration file and put it in place.
+The very first thing you should is creating .gsequencer directory in your $HOME, download sample configuration file and put it in place.
 
     mkdir ~/.gsequencer
     cd ~/.gsequencer
