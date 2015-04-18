@@ -14,7 +14,7 @@ In conjunction with `gsequencer` you need a realtime kernel and alsa support. `g
 ## Releases
 
 * [ags-devel-master](https://github.com/weedlight/ags-devel/archive/master.zip)
-* [ags-0.4.2-49](http://weedlight.github.io/ags-devel/downloads/ags-0_4_2-49.tar.bz2) (stable)
+* [ags-0.4.2-50](http://weedlight.github.io/ags-devel/downloads/ags-0_4_2-50.tar.bz2) (stable)
 * [ags-0.4.1](http://weedlight.github.io/ags-devel/downloads/ags-0_4_1.tar.bz2)
 * [ags-0.4.0](http://weedlight.github.io/ags-devel/downloads/ags-0_4_0.tar.bz2)
 
