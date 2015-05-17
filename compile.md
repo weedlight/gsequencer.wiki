@@ -19,6 +19,7 @@ Below are the dependencies of `ags` listed as well as the link to it's project h
 * gmp: [Gnu MP Bignum](http://gmplib.org/)
 * libasound2: [ALSA](http://alsa-project.org)
 * ladspa-sdk: [LADSPA](http://www.ladspa.org)
+* lv2: [Lv2](http://www.lv2plug.in)
 * libsndfile1: [Sndfile-1](http://www.mega-nerd.com/libsndfile/)
 * libinstpatch1: [Instpatch-1](http://www.swamiproject.org)
 * libxml2: [Gnome XML-2](http://www.gnome.org)
